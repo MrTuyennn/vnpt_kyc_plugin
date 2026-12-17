@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+### Thêm
+- iOS: hỗ trợ Swift Package Manager (`ios/vnpt_kyc_plugin/Package.swift`). Source Swift và `eKYCLib.xcframework` chuyển vào `ios/vnpt_kyc_plugin/`; podspec (CocoaPods) vẫn dùng được.
+
 ## 1.0.1 — 2026-11-25
 
 ### Sửa

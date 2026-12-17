@@ -482,7 +482,7 @@ flutter pub run pigeon --input pigeon/native_ekyc_api.dart
 Nâng cấp binary VNPT:
 
 - **Android**: thay file trong `android/libs/`, sửa tên trong `android/build.gradle` và SHA-256 trong `android/libs/README.md`.
-- **iOS**: thay `ios/Frameworks/eKYCLib.xcframework` (thư mục thật, không dùng symlink), kiểm tra lại bảng map enum trong `ios/Classes/EkycEngineBridge.swift`.
+- **iOS**: thay `ios/vnpt_kyc_plugin/Frameworks/eKYCLib.xcframework` (thư mục thật, không dùng symlink), kiểm tra lại bảng map enum trong `ios/vnpt_kyc_plugin/Sources/vnpt_kyc_plugin/EkycEngineBridge.swift`.
 
 Phát hành: cập nhật `version` trong `pubspec.yaml` + `ios/vnpt_kyc_plugin.podspec`, ghi `CHANGELOG.md`, rồi tạo tag `vX.Y.Z`.
 

@@ -8,7 +8,7 @@ import 'package:pigeon/pigeon.dart';
     kotlinOut:
         'android/src/main/kotlin/com/vnpt/vnpt_kyc_plugin/NativeEkyc.g.kt',
     kotlinOptions: KotlinOptions(package: 'com.vnpt.vnpt_kyc_plugin'),
-    swiftOut: 'ios/Classes/NativeEkyc.g.swift',
+    swiftOut: 'ios/vnpt_kyc_plugin/Sources/vnpt_kyc_plugin/NativeEkyc.g.swift',
     swiftOptions: SwiftOptions(),
   ),
 )
